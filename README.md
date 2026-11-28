@@ -9,6 +9,10 @@ I build web applications end to end — from the interface users see to the APIs
 - Contributing to [rootsiemen/loophole](https://github.com/rootsiemen/loophole) — a lightweight static security scanner for JS/TS, Python, Go and PHP — fixing one open issue a day
 - Building and running products at Fatina Inc
 
+## 💬 Kind words
+
+> "Thank you, @neila31 — lovely, focused contribution!" — [rootsiemen](https://github.com/rootsiemen), maintainer of loophole, on [PR #36](https://github.com/rootsiemen/loophole/pull/36)
+
 ## 🛠️ Tech Stack
 
 **Frontend:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
